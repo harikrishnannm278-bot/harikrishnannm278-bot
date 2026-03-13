@@ -1,16 +1,39 @@
-## Hi there 👋
+Hi, I'm Harikrishnan N M .
 
-<!--
-**harikrishnannm278-bot/harikrishnannm278-bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Engineering | Data Analytics | Machine Learning | Full Stack Development
 
-Here are some ideas to get you started:
+I build data pipelines, analytics systems, and intelligent applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tech Stack
+
+Languages
+Python, JavaScript, SQL, Java
+
+Data & Analytics
+Pandas, NumPy, Power BI
+
+Data Engineering
+Apache Spark, Apache Airflow, ETL Pipelines
+
+Web Development
+React.js, Node.js, Express.js
+
+Machine Learning
+TensorFlow, OpenCV, YOLO
+
+Key Projects
+
+FraudLens
+Real-time fraud detection data pipeline using Spark, Kafka, and Airflow.
+
+RetailIQ
+Retail sales analytics project with Python and Power BI dashboards.
+
+Capricorn Diagnostics Website
+Full stack web application built with React and Node.js.
+
+Vehicle Tracking System
+Computer vision system for real-time vehicle detection.
+
+Face Recognition System
+Machine learning system for face detection and recognition.
